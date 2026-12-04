@@ -1,0 +1,6 @@
+{
+  "name": "Auto Edit Tool",
+  "description": "9:16 Instagram Reels 3-layer auto video editor with link fetching, live ExoPlayer preview, random watermark placement, and HD/FHD MP4 export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
